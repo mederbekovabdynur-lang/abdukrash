@@ -1,0 +1,36 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+.container {
+    width: 350px;
+    padding: 20px;
+    background-color: rgb(75, 4, 4);
+    box-shadow: 0 4px 10px black;
+    margin: 100px auto;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.container button {
+    padding: 10px 20px;
+    font-size: 26px;
+    background-color: white;
+    color: green;
+    font-weight: 900;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+#number {
+    font-size: 28px;
+    font-weight: 900;
+    color: white;
+}
+
